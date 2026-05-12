@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+.continer{
+width: 1280px;
+margin-left: auto;
+margin-right: auto;
+}
+
+#animate{
+    padding-top: 300px;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.ball{
+    animation: ball-animation 1s linear infinite;
+}
+
+.ball img{
+      border-radius: 50%;
+       transition: all 0.8s linear;
+}
+
+.ball img:hover{
+box-shadow: 5px 5px 70px red;
+border-radius: 50%;
+width: 600px;
+}
+
+@keyframes ball-animation {
+    0%{
+transform: translateY(0);
+    }50%{
+transform: translateY(-150px);
+    }100%{
+        transform: translateY(0);
+        transform: scaleX(1.1);
+        transform: scaleY(0.9);
+    }
+}
+
+.load{
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+animation: close 3s linear forwards;
+}
+
+@keyframes close {
+    0%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 1;
+    }
+    80%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+z-index: -1;
+    }
+}
+
+.loading{
+    width: 100px;
+    height: 100px;
+background-color: rgba(126, 126, 126, 0.511);
+    border-radius: 50px;
+ border: 5px solid rgba(0, 0, 0, 0);
+ border-top-color: rgb(255, 255, 255);
+ animation: load 1s linear infinite;
+}
+
+
+
+@keyframes load {
+    0%{
+        transform: rotate(0);
+    }100%{
+        transform: rotate(360deg);
+    }
+}
+
+.car-content{
+    background-color: red;
+    position: relative;  
+}
+
+.car-content .car{
+    position: absolute;
+    margin-left: 100px;
+}
+
+.car-content .car-back-ball{
+    position: absolute;
+ top: 675px;
+    left: 1109px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+        animation: aylan 0.1s linear infinite;
+}
+
+.car-content .car-front-ball{
+        position: absolute;
+    bottom: -919px;
+    right: -1070px;
+    width: 242px;
+    height: 240px;
+    border-radius: 50%;
+    animation: aylan 0.1s linear infinite;
+}
+
+@keyframes aylan {
+    0%{
+
+    }100%{
+        rotate: 360deg;
+    }
+}
+
